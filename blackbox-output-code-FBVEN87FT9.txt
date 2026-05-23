@@ -1,0 +1,18 @@
+neural-sync-ai/
+├── package.json              (root)
+├── frontend/
+│   ├── package.json
+│   ├── tsconfig.json
+│   ├── tailwind.config.ts
+│   ├── next.config.js
+│   ├── postcss.config.js
+│   └── src/
+│       ├── app/
+│       │   ├── globals.css
+│       │   ├── layout.tsx
+│       │   └── page.tsx
+│       └── components/
+│           └── layout/
+│               ├── Navbar.tsx
+│               └── Footer.tsx
+└── README.md
